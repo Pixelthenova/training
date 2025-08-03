@@ -3,3 +3,5 @@ The requirement for this website is to use the little knowledge i have form the 
 i hope i will do good and for those who will see the project, bear with me as i will quickly get better and end up working and doing bigger project.
 
 For future employers i have a goal: become a software engeineer  ond become slowly but surely an asset you wont be able to afford not hirering!
+<!-- edits -->
+<!-- finished the assignement please note that i will revise the assignement after learning more css and i will adapt it to incorporate new knowledge -->
